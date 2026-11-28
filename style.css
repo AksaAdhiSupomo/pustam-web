@@ -62,6 +62,7 @@ header{
 }
 
 .logo img{
+    width:auto;
     height:60px;
 }
 
@@ -96,7 +97,17 @@ header{
 .hamburger{
     display:none;
     font-size:32px;
+    font-family:inherit;
+    color:inherit;
+    background:none;
+    border:0;
+    padding:0;
     cursor:pointer;
+}
+
+.hamburger:focus-visible{
+    outline:2px solid #d62828;
+    outline-offset:4px;
 }
 
 /* =======================
@@ -252,6 +263,7 @@ header{
 
 .footer-logo{
     width:90px;
+    height:auto;
     margin:0 auto 20px;
 }
 
@@ -418,4 +430,5 @@ header{
     width:90%;
     max-width:380px;
     height:auto;
+}
 }
